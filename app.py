@@ -291,7 +291,7 @@ def load_embedder():
 @st.cache_resource
 def load_llm():
     return ChatGroq(
-        model="llama-3.3-70b-versatile",   # upgraded model
+        model="openai/gpt-oss-120b",   # upgraded model
         api_key=os.getenv("GROQ_API_KEY"),
         temperature=0.0,
         max_tokens=2048,                    # 0 = consistent legal answers
